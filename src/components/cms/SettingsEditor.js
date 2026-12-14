@@ -23,6 +23,7 @@ export default function SettingsEditor() {
         <div className="field" key={f.key}>
           <label>{f.label}</label>
           {f.type === 'textarea' ? <textarea rows={3} value={v[f.key] ?? ''} onChange={(e) => setV({ ...v, [f.key]: e.target.value })} />
+            : f.type === 'boolean' ? <input type="checkbox" checked={!!v[f.key]} onChange={(e) => setV({ ...v, [f.key]: e.target.checked })} />
             : f.type === 'image' ? <ImageUpload value={v[f.key]} onChange={(u) => setV({ ...v, [f.key]: u })} folder={f.folder} />
             : <input value={v[f.key] ?? ''} onChange={(e) => setV({ ...v, [f.key]: e.target.value })} />}
         </div>

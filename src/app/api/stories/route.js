@@ -1,6 +1,7 @@
 
 import { publicClient } from '@/lib/supabase/public';
 import { validateStory, cleanStory } from '@/lib/storyRules';
+import { isSuspended } from '@/lib/suspension';
 
 export const runtime = 'nodejs';
 
@@ -16,6 +17,14 @@ const BOOLEAN_FIELDS = [
 // Never log request bodies or headers.
 // This protects the anonymity of report submitters.
 export async function POST(req) {
+  // Public Service Switch: reject before parsing or processing any content.
+  if (await isSuspended()) {
+    return Response.json(
+      { errors: { form: 'Layanan sedang tidak tersedia. Coba lagi nanti.' } },
+      { status: 503, headers: { 'Retry-After': '300' } }
+    );
+  }
+
   let body;
 
   // 1. Parse and validate JSON structure

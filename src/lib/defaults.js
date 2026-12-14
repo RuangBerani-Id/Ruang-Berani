@@ -18,6 +18,7 @@ export const DEFAULT_SETTINGS = {
   footer_title: 'Mental Health and Anti Violence issue driven community',
   footer_text: 'Jakarta, Encouraging youth to speak up about mental health and fight against violence and bullying',
   social_youtube: '', social_instagram: '', social_tiktok: '', social_linkedin: '',
+  site_suspended: false,
 };
 
 export const SETTINGS_FIELDS = [
@@ -41,4 +42,5 @@ export const SETTINGS_FIELDS = [
   { key: 'social_instagram', label: 'Instagram URL' },
   { key: 'social_tiktok', label: 'TikTok URL' },
   { key: 'social_linkedin', label: 'LinkedIn URL' },
+  { key: 'site_suspended', label: 'Suspend public site (shows maintenance page, blocks story submissions)', type: 'boolean' },
 ];
