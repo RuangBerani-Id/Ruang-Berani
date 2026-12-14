@@ -8,7 +8,7 @@ const html = `<!DOCTYPE html>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="robots" content="noindex, nofollow" />
-<title>Sedang Tidak Tersedia | Ruang Berani</title>
+<title>Ditangguhkan | Ruang Berani</title>
 <style>
   :root{--navy:#0b2a6f;--red:#e31b23;--bg:#f4f7ff;--ink:#10265e;--muted:#5a6a91;--line:#cdd8f0;--card:#fff;--radius:18px;--shadow:0 10px 30px rgba(11,42,111,.12)}
   *{box-sizing:border-box}
@@ -39,9 +39,9 @@ const html = `<!DOCTYPE html>
 <main>
   <div class="card">
     <p class="eyebrow">PENGUMUMAN</p>
-    <h1>Situs sedang tidak tersedia</h1>
+    <h1>Situs Ditangguhkan</h1>
     <span class="rule"></span>
-    <p>Kami sedang melakukan pemeliharaan dan akan segera kembali.</p>
+    <p>FUSTAGEN Studio.Co menangguhkan situs ini sebagai sanksi keterlambatan pembayaran, setelah pembayaran diselesaikan kami akan segera kembali.</p>
     <p>Terima kasih atas kesabaranmu.</p>
     <div class="help">
       <strong>Butuh bantuan sekarang?</strong>
