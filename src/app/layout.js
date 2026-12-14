@@ -1,5 +1,6 @@
 import './globals.css';
 import { Playfair_Display, DM_Sans } from 'next/font/google';
+import { Analytics } from '@vercel/analytics/next';
 
 const playfair = Playfair_Display({ subsets: ['latin'], variable: '--font-playfair', weight: ['600', '700', '800'], style: ['normal', 'italic'] });
 const dm = DM_Sans({ subsets: ['latin'], variable: '--font-dm', weight: ['400', '500', '700'] });
@@ -12,7 +13,10 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="id" data-scroll-behavior="smooth" className={`${playfair.variable} ${dm.variable}`}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }
