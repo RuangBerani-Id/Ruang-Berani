@@ -6,7 +6,7 @@ export const NAV = [
 ];
 // VERIFY these numbers/channels with RB before launch.
 export const HELP_LINES = [
-  { name: 'SAPA 129 (KemenPPPA)', detail: 'Telepon 129 atau WhatsApp 08111-129-129' },
+  { name: 'SAPA 129 (KemenPPPA)', detail: 'Telepon 129 / WhatsApp 08111-129-129' },
 ];
 export const RETENTION_TEXT =
   'Cerita disimpan selama masih diperlukan untuk pendampingan, lalu dihapus bila sudah tidak diperlukan atau atas permintaanmu (untuk cerita yang menyertakan kontak).';
